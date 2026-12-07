@@ -28,6 +28,8 @@ Aplikasi sederhana untuk mengklasifikasikan jenis daun mangrove dari gambar meng
 * **Dataset Referensi:** https://data.mendeley.com/datasets/fc5sm4x88c/1
 
 ## Cara Menjalankan di Lokal
-1. Install library yang dibutuhkan:
+1. Clone atau download repositori ini, lalu unduh file model (`.keras`) dari Google Drive dan letakkan di dalam folder `Program/`.
+2. Masuk ke folder `Program` dan install library yang dibutuhkan:
    ```bash
+   cd Program
    pip install -r requirements.txt
