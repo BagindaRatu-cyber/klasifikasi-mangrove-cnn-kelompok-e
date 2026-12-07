@@ -23,8 +23,8 @@ Aplikasi sederhana untuk mengklasifikasikan jenis daun mangrove dari gambar meng
 *Contoh gambar daun mangrove untuk pengujian program tersedia di dalam folder `DataTest/`.*
 
 ## Tautan Proyek
+* **Google Drive (Model `.keras`, Dataset Lengkap & Program):** https://drive.google.com/drive/folders/1uXawLYWTlpfm4UAQtxumGHzPXpxH1-Ds?usp=sharing
 * **Video Demo:** [Tempel link video YouTube/Drive di sini]
-* **Dataset Lengkap:** https://drive.google.com/drive/folders/1uXawLYWTlpfm4UAQtxumGHzPXpxH1-Ds?usp=sharing
 * **Dataset Referensi:** https://data.mendeley.com/datasets/fc5sm4x88c/1
 
 ## Cara Menjalankan di Lokal
