@@ -21,10 +21,11 @@ Semester 3 | Tahun Akademik 2026/2027
 ## Tentang Proyek
 Aplikasi sederhana untuk mengklasifikasikan jenis daun mangrove dari gambar menggunakan metode **Convolutional Neural Network (CNN)** (Computer Vision).
 
+
 ## Tautan Proyek
-* **Link Aplikasi:** [Tempel link aplikasi di sini]
 * **Video Demo:** [Tempel link video YouTube/Drive di sini]
-* **Referensi Dataset:** [Tempel link jika ada]
+* **Dataset Lengkap:** https://drive.google.com/drive/folders/1uXawLYWTlpfm4UAQtxumGHzPXpxH1-Ds?usp=sharing
+* **Dataset Referensi:** https://data.mendeley.com/datasets/fc5sm4x88c/1
 
 ## Cara Menjalankan di Lokal
 1. Install library yang dibutuhkan:
